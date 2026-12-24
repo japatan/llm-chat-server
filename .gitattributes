@@ -1,0 +1,3 @@
+# Scripts and makefiles need Unix line endings, also in a copy on Windows
+* text=auto eol=lf
+*.png binary
