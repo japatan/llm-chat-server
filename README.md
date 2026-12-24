@@ -1,6 +1,6 @@
-# uqllm
+# LLM chat server
 
-A chat server and a command line client in C. The server shares one language model between many users over HTTP.
+A chat server and a command line client in C. The server shares one language model between many users over HTTP. The programs are called `uqllmserver` and `uqllmclient`.
 
 ![Chat page of uqllmserver in a browser](docs/uqllm-chat.png)
 
@@ -96,4 +96,4 @@ The `@ai` tags in the code describe how AI was used in the original coursework. 
 
 If you take this course, do your own work: copying from here is academic misconduct.
 
-Related projects: [uqsynonym](https://github.com/japatan/uqsynonym) and [uqmakelite](https://github.com/japatan/uqmakelite).
+Related projects: [synonym-finder](https://github.com/japatan/synonym-finder) and [mini-build-tool](https://github.com/japatan/mini-build-tool).
